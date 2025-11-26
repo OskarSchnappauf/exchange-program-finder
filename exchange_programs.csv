@@ -1,0 +1,16 @@
+program_name,country,continent,duration_weeks,language,age_min,age_max,cost_eur,housing_type,scholarship_available
+EuroCulture Camp,Germany,Europe,4,German,15,18,1200,Host Family,yes
+Mediterranean Exchange,Spain,Europe,6,Spanish,16,19,1400,Residence,no
+Nordic Science Program,Sweden,Europe,8,English,17,20,2000,Host Family,yes
+Alpine Leadership Week,Austria,Europe,1,German,14,17,600,Residence,no
+Baltic Eco Study,Estonia,Europe,3,English,15,18,900,Host Family,yes
+Canadian Outdoor School,Canada,North America,4,English,15,18,1500,Cabin,no
+US STEM Summer,USA,North America,6,English,16,19,2200,Residence,yes
+Tokyo Language Immersion,Japan,Asia,8,Japanese,16,20,2500,Host Family,no
+Korean Culture Academy,South Korea,Asia,4,Korean,15,18,1800,Dormitory,no
+Sydney Marine Biology,Australia,Oceania,6,English,17,21,2600,Residence,yes
+Cape Town History Tour,South Africa,Africa,2,English,15,19,1100,Host Family,no
+Brazil Arts Exchange,Brazil,South America,4,Portuguese,16,20,1300,Host Family,yes
+Andes Adventure,Chile,South America,3,Spanish,15,18,1000,Camping,no
+Dublin English Camp,Ireland,Europe,2,English,14,17,900,Host Family,yes
+Paris Art Studio,France,Europe,4,French,15,18,1600,Residence,no
